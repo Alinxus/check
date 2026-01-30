@@ -1,0 +1,6 @@
+.claude/
+*.out
+*.test
+*.mod
+*.sum
+.DS_Store
